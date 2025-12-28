@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main() {
+    int n;
+    printf("Enter the size of the square (positive integer): ");
+    if (scanf("%d", &n) != 1 || n <= 0) {
+        printf("Invalid input. Please enter a positive integer.\n");
+        return 1;
+    }
+    int num = 1;
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            printf("%-4d", num++);
+        }
+        printf("\n");
+    }
+    return 0;
+}
